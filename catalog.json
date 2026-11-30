@@ -108,8 +108,7 @@
     "url": "https://mhamedshasho.github.io/Redro-flowchart/",
     "image": "./assets/logos/redro-flowchart.svg",
     "apkUrl": "https://github.com/mhamedshasho/Redro-flowchart/releases/download/android-preview-45839525615/redro-flowchart-android-apk.apk",
-    "repo": "https://github.com/mhamedshasho/Redro-flowchart",
-    "cover": "https://raw.githubusercontent.com/mhamedshasho/Redro-flowchart/main/assets/logos/redro-flowchart.svg"
+    "repo": "https://github.com/mhamedshasho/Redro-flowchart"
   },
   {
     "id": "redro-reserve",
@@ -171,5 +170,27 @@
     "image": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAMIC/main/assets/logo-square-512.png",
     "repo": "https://github.com/mhamedshasho/REDRO-ISLAM",
     "cover": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAM/main/assets/logo-square-512.png"
+  },
+  {
+    "id": "redro-tools",
+    "name": "Redro Tools",
+    "category": "tools",
+    "version": "1.0",
+    "status": "available",
+    "description": "مجموعة أدوات ويب مجانية للاستخدام اليومي، تعمل من المتصفح وتضم أدوات مساعدة متنوعة.",
+    "url": "https://mhamedshasho.github.io/redro-tools/",
+    "image": "./icon.svg",
+    "repo": "https://github.com/mhamedshasho/redro-tools"
+  },
+  {
+    "id": "redro-pdf-converter",
+    "name": "Redro PDF Converter",
+    "category": "tools",
+    "version": "0.1",
+    "status": "coming",
+    "description": "مشروع لتحويل ملفات PDF على الهاتف والحاسوب. صفحة المشروع تعرض حالة التطوير والإصدارات عند توفرها.",
+    "url": "",
+    "image": "./icon.svg",
+    "repo": "https://github.com/mhamedshasho/Redro-pdf-converter-"
   }
 ]
