@@ -45,7 +45,8 @@
     "status": "coming",
     "description": "مشروع قيد التطوير لإدارة الموظفين والحضور والانصراف والفروع. النسخة الحالية أساس أولي وليست نظاماً مكتملاً.",
     "url": "",
-    "image": "https://raw.githubusercontent.com/mhamedshasho/redro-workforce/main/assets/app-icon-512.png"
+    "image": "https://raw.githubusercontent.com/mhamedshasho/redro-workforce/main/assets/app-icon-512.png",
+    "repo": "https://github.com/mhamedshasho/redro-workforce"
   },
   {
     "id": "redro-center-cash",
@@ -57,7 +58,8 @@
     "url": "https://aleppo-center-cash.vercel.app/",
     "image": "https://raw.githubusercontent.com/mhamedshasho/aleppo-center-cash/main/client/public/redro-mark.png",
     "windowsUrl": "https://github.com/mhamedshasho/aleppo-center-cash/releases/download/windows-v1.0.2/Aleppo.Center.Cash.Setup.1.0.9.exe",
-    "windowsPortableUrl": "https://github.com/mhamedshasho/aleppo-center-cash/releases/download/windows-v1.0.2/Aleppo.Center.Cash.1.0.9.exe"
+    "windowsPortableUrl": "https://github.com/mhamedshasho/aleppo-center-cash/releases/download/windows-v1.0.2/Aleppo.Center.Cash.1.0.9.exe",
+    "cover": "https://raw.githubusercontent.com/mhamedshasho/aleppo-center-cash/main/client/public/redro-mark.png"
   },
   {
     "id": "redro-barber-manager",
@@ -69,7 +71,8 @@
     "url": "https://redro-barber-manager.vercel.app/",
     "image": "./icon.svg",
     "apkUrl": "https://github.com/mhamedshasho/redro-barber-manager/releases/download/android-preview-45839532615/redro-barber-manager-android-apk.apk",
-    "repo": "https://github.com/mhamedshasho/redro-barber-manager"
+    "repo": "https://github.com/mhamedshasho/redro-barber-manager",
+    "cover": "https://raw.githubusercontent.com/mhamedshasho/redro-barber-manager/main/assets/brand-concepts/redro-barber-manager.jpg"
   },
   {
     "id": "redro-barber-client",
@@ -81,7 +84,8 @@
     "url": "https://redro-barber-client.vercel.app/",
     "image": "./icon.svg",
     "apkUrl": "https://github.com/mhamedshasho/redro-barber-client/releases/download/android-preview-45839541129/redro-barber-client-android-apk.apk",
-    "repo": "https://github.com/mhamedshasho/redro-barber-client"
+    "repo": "https://github.com/mhamedshasho/redro-barber-client",
+    "cover": "https://raw.githubusercontent.com/mhamedshasho/redro-barber-client/main/assets/brand-concepts/redro-barber-client.jpg"
   },
   {
     "id": "redro-school-planner",
@@ -106,7 +110,8 @@
     "url": "https://mhamedshasho.github.io/Redro-flowchart/",
     "image": "./assets/logos/redro-flowchart.svg",
     "apkUrl": "https://github.com/mhamedshasho/Redro-flowchart/releases/download/android-preview-45839525615/redro-flowchart-android-apk.apk",
-    "repo": "https://github.com/mhamedshasho/Redro-flowchart"
+    "repo": "https://github.com/mhamedshasho/Redro-flowchart",
+    "cover": "https://raw.githubusercontent.com/mhamedshasho/Redro-flowchart/main/assets/logos/redro-flowchart.svg"
   },
   {
     "id": "redro-reserve",
@@ -115,10 +120,11 @@
     "version": "1.0",
     "status": "available",
     "description": "تطبيق محلي لإدارة حجوزات الطاولات وأجهزة PlayStation والغرف والموارد، مع كشف تعارض المواعيد والنسخ الاحتياطي.",
-    "url": "",
+    "url": "https://mhamedshasho.github.io/Redro-reserve/",
     "image": "./icon.svg",
     "apkUrl": "https://github.com/mhamedshasho/Redro-reserve/releases/download/android-preview-45839314835/redro-reserve-android-apk.apk",
-    "repo": "https://github.com/mhamedshasho/Redro-reserve"
+    "repo": "https://github.com/mhamedshasho/Redro-reserve",
+    "cover": "https://raw.githubusercontent.com/mhamedshasho/Redro-reserve/main/assets/brand-concepts/redro-reserve.jpg"
   },
   {
     "id": "redro-connect",
@@ -165,6 +171,8 @@
     "status": "available",
     "description": "تطبيق إسلامي يجمع مواقيت الصلاة والأذان والمصحف والأذكار والقبلة والسبحة وحاسبة الزكاة.",
     "url": "",
-    "image": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAMIC/main/assets/logo-square-512.png"
+    "image": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAMIC/main/assets/logo-square-512.png",
+    "repo": "https://github.com/mhamedshasho/REDRO-ISLAM",
+    "cover": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAM/main/assets/logo-square-512.png"
   }
 ]
