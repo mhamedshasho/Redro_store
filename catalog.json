@@ -69,10 +69,9 @@
     "status": "available",
     "description": "نظام إدارة صالون حلاقة يشمل العملاء والخدمات والمواعيد والحضور والانتظار والتقارير.",
     "url": "https://redro-barber-manager.vercel.app/",
-    "image": "./icon.svg",
+    "image": "https://raw.githubusercontent.com/mhamedshasho/redro-barber-manager/main/icon.svg",
     "apkUrl": "https://github.com/mhamedshasho/redro-barber-manager/releases/download/android-preview-45839532615/redro-barber-manager-android-apk.apk",
-    "repo": "https://github.com/mhamedshasho/redro-barber-manager",
-    "cover": "https://raw.githubusercontent.com/mhamedshasho/redro-barber-manager/main/assets/brand-concepts/redro-barber-manager.jpg"
+    "repo": "https://github.com/mhamedshasho/redro-barber-manager"
   },
   {
     "id": "redro-barber-client",
@@ -82,10 +81,9 @@
     "status": "available",
     "description": "بوابة العملاء التابعة لـ Redro Barber لعرض الملف الشخصي والمواعيد وطلب حجز موعد متاح.",
     "url": "https://redro-barber-client.vercel.app/",
-    "image": "./icon.svg",
+    "image": "https://raw.githubusercontent.com/mhamedshasho/redro-barber-client/main/icon.svg",
     "apkUrl": "https://github.com/mhamedshasho/redro-barber-client/releases/download/android-preview-45839541129/redro-barber-client-android-apk.apk",
-    "repo": "https://github.com/mhamedshasho/redro-barber-client",
-    "cover": "https://raw.githubusercontent.com/mhamedshasho/redro-barber-client/main/assets/brand-concepts/redro-barber-client.jpg"
+    "repo": "https://github.com/mhamedshasho/redro-barber-client"
   },
   {
     "id": "redro-school-planner",
@@ -123,8 +121,7 @@
     "url": "https://mhamedshasho.github.io/Redro-reserve/",
     "image": "./icon.svg",
     "apkUrl": "https://github.com/mhamedshasho/Redro-reserve/releases/download/android-preview-45839314835/redro-reserve-android-apk.apk",
-    "repo": "https://github.com/mhamedshasho/Redro-reserve",
-    "cover": "https://raw.githubusercontent.com/mhamedshasho/Redro-reserve/main/assets/brand-concepts/redro-reserve.jpg"
+    "repo": "https://github.com/mhamedshasho/Redro-reserve"
   },
   {
     "id": "redro-connect",
