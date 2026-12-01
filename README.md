@@ -27,3 +27,7 @@ No payment collection is enabled. Payment providers must be integrated only afte
 ## Android app updates
 
 The Android storefront now resolves the newest APK asset from each app repository's latest GitHub Release when the user requests a download. Android still requires the user to confirm installation. Updating an installed app without uninstalling it also requires the new APK to be signed with the same signing key as the installed build; preview/debug builds created with different temporary keys cannot be upgraded in place.
+
+## Interface design
+
+The storefront follows Material Design 3 principles with Redro's dark charcoal and red brand identity: semantic color tokens, adaptive layouts, clear component hierarchy, accessible focus states, touch-friendly controls, and reduced-motion support. The PWA manifest theme and background colors are kept aligned with the storefront surface palette.
