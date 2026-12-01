@@ -172,17 +172,6 @@
     "cover": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAM/main/assets/logo-square-512.png"
   },
   {
-    "id": "redro-tools",
-    "name": "Redro Tools",
-    "category": "tools",
-    "version": "1.0",
-    "status": "available",
-    "description": "مجموعة أدوات ويب مجانية للاستخدام اليومي، تعمل من المتصفح وتضم أدوات مساعدة متنوعة.",
-    "url": "https://mhamedshasho.github.io/redro-tools/",
-    "image": "./icon.svg",
-    "repo": "https://github.com/mhamedshasho/redro-tools"
-  },
-  {
     "id": "redro-pdf-converter",
     "name": "Redro PDF Converter",
     "category": "tools",
