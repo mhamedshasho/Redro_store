@@ -42,3 +42,7 @@ Publishing a paid project requires acceptance of Redro's fixed 15% share of each
 ## Important
 
 GitHub Pages serves project files publicly. Do not upload secrets, private data, API keys, or files that should not be public. The store currently lists and opens HTML projects; it does not process payments or provide access control for paid downloads.
+
+## Paid projects and file privacy
+
+For a paid project, do **not** put its real `index.html`, source files, or ZIP archive in this public repository. Add only its public listing metadata (`project.json`) with `name`, `description`, `version`, and `price`; omit `indexFile` and `zipFile`. The store will show a WhatsApp purchase-request link instead of public open/download buttons. After payment is arranged and confirmed manually, deliver the project privately. Putting paid files in this public repository makes them publicly accessible and cannot be secured by hiding buttons in the storefront.
