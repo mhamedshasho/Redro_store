@@ -118,7 +118,7 @@
     "status": "available",
     "description": "تطبيق محلي لإدارة حجوزات الطاولات وأجهزة PlayStation والغرف والموارد، مع كشف تعارض المواعيد والنسخ الاحتياطي.",
     "url": "https://mhamedshasho.github.io/Redro-reserve/",
-    "image": "./icon.svg",
+    "image": "https://raw.githubusercontent.com/mhamedshasho/Redro-reserve/main/assets/icons/icon.svg",
     "apkUrl": "https://github.com/mhamedshasho/Redro-reserve/releases/download/android-preview-45839314835/redro-reserve-android-apk.apk",
     "repo": "https://github.com/mhamedshasho/Redro-reserve"
   },
@@ -130,7 +130,7 @@
     "status": "coming",
     "description": "مشروع تواصل مباشر بين الأجهزة يعتمد على WebRTC وتخزين المحادثات محلياً. الاتصال في المرحلة الحالية يتطلب إعداداً يدوياً.",
     "url": "",
-    "image": "./icon.svg",
+    "image": "https://raw.githubusercontent.com/mhamedshasho/Redro-connect/main/assets/icon.svg",
     "apkUrl": "https://github.com/mhamedshasho/Redro-connect/releases/download/android-preview-45839293664/redro-connect-android-apk.apk",
     "repo": "https://github.com/mhamedshasho/Redro-connect"
   },
