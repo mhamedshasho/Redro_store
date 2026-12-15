@@ -58,8 +58,9 @@
     "url": "https://aleppo-center-cash.vercel.app/",
     "image": "https://raw.githubusercontent.com/mhamedshasho/aleppo-center-cash/main/client/public/redro-mark.png",
     "windowsUrl": "https://github.com/mhamedshasho/aleppo-center-cash/releases/download/windows-v1.0.2/Aleppo.Center.Cash.Setup.1.0.9.exe",
-    "windowsPortableUrl": "https://github.com/mhamedshasho/aleppo-center-cash/releases/download/windows-v1.0.2/Aleppo.Center.Cash.1.0.9.exe",
-    "cover": "https://raw.githubusercontent.com/mhamedshasho/aleppo-center-cash/main/client/public/redro-mark.png"
+    "windowsPortableUrl": "https://github.com/mhamedshasho/aleppo-center-cash/releases/download/portable-v157/Aleppo.Center.Cash.Portable.1.0.9.exe",
+    "cover": "https://raw.githubusercontent.com/mhamedshasho/aleppo-center-cash/main/client/public/redro-mark.png",
+    "apkUrl": "https://github.com/mhamedshasho/aleppo-center-cash/releases/download/v1.0.279/app-release.apk"
   },
   {
     "id": "redro-barber-manager",
@@ -107,7 +108,7 @@
     "description": "تطبيق محلي لإدارة حجوزات الطاولات وأجهزة PlayStation والغرف والموارد، مع كشف تعارض المواعيد والنسخ الاحتياطي.",
     "url": "https://mhamedshasho.github.io/Redro-reserve/",
     "image": "https://raw.githubusercontent.com/mhamedshasho/Redro-reserve/main/assets/icons/icon.svg",
-    "apkUrl": "https://github.com/mhamedshasho/Redro-reserve/releases/download/android-preview-45839314835/redro-reserve-android-apk.apk",
+    "apkUrl": "https://github.com/mhamedshasho/Redro-reserve/releases/download/android-preview-45839554910/redro-reserve-android-apk.apk",
     "repo": "https://github.com/mhamedshasho/Redro-reserve"
   },
   {
@@ -144,7 +145,8 @@
     "description": "تطبيق إسلامي يجمع مواقيت الصلاة والأذان والمصحف والأذكار والقبلة والسبحة وحاسبة الزكاة.",
     "url": "",
     "image": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAMIC/main/assets/logo-square-512.png",
-    "repo": "https://github.com/mhamedshasho/REDRO-ISLAM",
-    "cover": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAM/main/assets/logo-square-512.png"
+    "repo": "https://github.com/mhamedshasho/REDRO-ISLAMIC",
+    "cover": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAM/main/assets/logo-square-512.png",
+    "apkUrl": "https://github.com/mhamedshasho/REDRO-ISLAMIC/releases/download/android-build-42/app-debug.apk"
   }
 ]
