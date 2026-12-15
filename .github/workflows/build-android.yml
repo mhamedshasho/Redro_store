@@ -64,13 +64,21 @@ jobs:
           mkdir -p android/app/src/main/java/com/redro/store
           cp android-native/MainActivity.java android/app/src/main/java/com/redro/store/MainActivity.java
           cp android-native/RedroDownloadsPlugin.java android/app/src/main/java/com/redro/store/RedroDownloadsPlugin.java
+          cp android-native/StoreUpdateWorker.java android/app/src/main/java/com/redro/store/StoreUpdateWorker.java
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('android/app/build.gradle')
+          s = p.read_text()
+          s = s.replace('dependencies {', 'dependencies {\n    implementation "androidx.work:work-runtime:2.9.0"\n    implementation "androidx.core:core:1.13.1"', 1)
+          p.write_text(s)
+          PY
           mkdir -p android/app/src/main/res/drawable-nodpi
           cp assets/logos/1795709949305.jpg android/app/src/main/res/drawable-nodpi/redro_store_logo.jpg
           python3 - <<'PY'
           from pathlib import Path
           p = Path("android/app/src/main/AndroidManifest.xml")
           s = p.read_text()
-          s = s.replace("<application", '<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />\n    <application', 1)
+          s = s.replace("<application", '<uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />\n    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />\n    <application', 1)
           s = s.replace('android:icon="@mipmap/ic_launcher"', 'android:icon="@drawable/redro_store_logo"')
           s = s.replace('android:roundIcon="@mipmap/ic_launcher_round"', 'android:roundIcon="@drawable/redro_store_logo"')
           p.write_text(s)
