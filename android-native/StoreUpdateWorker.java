@@ -63,7 +63,7 @@ public class StoreUpdateWorker extends Worker {
             JSONObject app = apps.getJSONObject(i);
             String id = app.optString("id");
             String name = app.optString("name", "Redro app");
-            String version = app.optString("version", "1.0");
+            String version = app.optString("version", "1.0") + "|" + app.optString("apkUrl", "") + "|" + app.optString("windowsUrl", "") + "|" + app.optString("windowsPortableUrl", "");
             if (id.isEmpty() || !"available".equals(app.optString("status", "available"))) continue;
             String previous = prefs.getString("app_" + id, null);
             if (initialized && previous == null) notify("new_" + id, "تطبيق جديد في Redro Store", name + " أصبح متاحاً للتنزيل");
