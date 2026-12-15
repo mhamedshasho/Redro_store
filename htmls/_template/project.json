@@ -1,0 +1,9 @@
+{
+  "name": "اسم المشروع",
+  "description": "وصف مختصر للمشروع.",
+  "version": "1.0.0",
+  "indexFile": "index.html",
+  "zipFile": "project.zip",
+  "price": 0,
+  "currency": "USD"
+}
