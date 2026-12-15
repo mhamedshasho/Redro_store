@@ -74,18 +74,6 @@
     "repo": "https://github.com/mhamedshasho/redro-barber-manager"
   },
   {
-    "id": "redro-barber-client",
-    "name": "Redro Barber Client",
-    "category": "business",
-    "version": "1.0",
-    "status": "available",
-    "description": "بوابة العملاء التابعة لـ Redro Barber لعرض الملف الشخصي والمواعيد وطلب حجز موعد متاح.",
-    "url": "https://redro-barber-client.vercel.app/",
-    "image": "https://raw.githubusercontent.com/mhamedshasho/redro-barber-client/main/icon.svg",
-    "apkUrl": "https://github.com/mhamedshasho/redro-barber-client/releases/download/android-preview-45839541129/redro-barber-client-android-apk.apk",
-    "repo": "https://github.com/mhamedshasho/redro-barber-client"
-  },
-  {
     "id": "redro-school-planner",
     "name": "Redro School Planner",
     "category": "education",
