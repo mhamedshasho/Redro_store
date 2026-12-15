@@ -31,3 +31,12 @@ The Android storefront now resolves the newest APK asset from each app repositor
 ## Interface design
 
 The storefront follows Material Design 3 principles with Redro's dark charcoal and red brand identity: semantic color tokens, adaptive layouts, clear component hierarchy, accessible focus states, touch-friendly controls, and reduced-motion support. The PWA manifest theme and background colors are kept aligned with the storefront surface palette.
+
+## Standalone HTML projects
+
+- Add each project as a separate folder inside `htmls/<project-slug>/`.
+- Include `project.json` and the launch file (normally `index.html`), plus all CSS, JavaScript, images, and other assets.
+- The storefront discovers project folders automatically; folders starting with `_` are excluded.
+- Visitors can open the hosted project or download the complete folder as a ZIP generated in the browser. A manually uploaded ZIP may be configured with `zipFile` instead.
+- For paid listings, Redro's share is fixed at 15% and the developer receives 85%. This share is not negotiable. Payments are not processed by the store; arrangements are made through WhatsApp, and no payment methods are currently integrated.
+- See [htmls/README.md](htmls/README.md) and [the project template](htmls/_template/) for the required structure.
