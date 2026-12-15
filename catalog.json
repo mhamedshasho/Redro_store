@@ -123,18 +123,6 @@
     "repo": "https://github.com/mhamedshasho/Redro-reserve"
   },
   {
-    "id": "redro-connect",
-    "name": "Redro Connect",
-    "category": "tools",
-    "version": "0.1",
-    "status": "coming",
-    "description": "مشروع تواصل مباشر بين الأجهزة يعتمد على WebRTC وتخزين المحادثات محلياً. الاتصال في المرحلة الحالية يتطلب إعداداً يدوياً.",
-    "url": "",
-    "image": "https://raw.githubusercontent.com/mhamedshasho/Redro-connect/main/assets/icon.svg",
-    "apkUrl": "https://github.com/mhamedshasho/Redro-connect/releases/download/android-preview-45839293664/redro-connect-android-apk.apk",
-    "repo": "https://github.com/mhamedshasho/Redro-connect"
-  },
-  {
     "id": "redro-pricing",
     "name": "Redro Pricing",
     "category": "business",
@@ -170,16 +158,5 @@
     "image": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAMIC/main/assets/logo-square-512.png",
     "repo": "https://github.com/mhamedshasho/REDRO-ISLAM",
     "cover": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAM/main/assets/logo-square-512.png"
-  },
-  {
-    "id": "redro-pdf-converter",
-    "name": "Redro PDF Converter",
-    "category": "tools",
-    "version": "0.1",
-    "status": "coming",
-    "description": "مشروع لتحويل ملفات PDF على الهاتف والحاسوب. صفحة المشروع تعرض حالة التطوير والإصدارات عند توفرها.",
-    "url": "",
-    "image": "./icon.svg",
-    "repo": "https://github.com/mhamedshasho/Redro-pdf-converter-"
   }
 ]
