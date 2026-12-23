@@ -140,13 +140,12 @@
     "id": "redro-islamic",
     "name": "Redro Islamic",
     "category": "tools",
-    "version": "0.9.52-test",
+    "version": "1.4.0",
     "status": "available",
-    "description": "تطبيق إسلامي متكامل يضم مواقيت الصلاة والأذان والمصحف والأذكار والقبلة والسبحة وحاسبة الزكاة، مع حسابات عائلية ومنافسات وتحديثات مستمرة.",
+    "description": "تطبيق إسلامي متكامل يضم مواقيت الصلاة والأذان والمصحف والأذكار والقبلة والسبحة وحاسبة الزكاة، مع حسابات عائلية ومنافسات وتحديثات مستمرة. نسخة الويب متاحة، ونسخة Android الموقعة قيد التجهيز.",
     "url": "https://mhamedshasho.github.io/REDRO-ISLAMIC/",
     "image": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAMIC/main/assets/logo-square-512.png",
     "repo": "https://github.com/mhamedshasho/REDRO-ISLAMIC",
-    "cover": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAMIC/main/assets/logo-square-512.png",
-    "apkUrl": "https://github.com/mhamedshasho/REDRO-ISLAMIC/releases/download/android-build-52/app-debug.apk"
+    "cover": "https://raw.githubusercontent.com/mhamedshasho/REDRO-ISLAMIC/main/assets/logo-square-512.png"
   }
 ]
