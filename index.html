@@ -84,6 +84,51 @@ footer{color:var(--muted)}
 
 
 .html-market{margin:34px 0;padding:20px;border:1px solid var(--line);border-radius:20px;background:var(--panel)}.html-market-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.html-market-head h2{margin:0}.html-policy{margin:12px 0 18px;padding:13px 15px;border:1px solid #71313a;background:#35171d;border-radius:13px;color:#ffe1e4;font-size:13px;line-height:1.8}.html-projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:12px}.html-project{display:flex;flex-direction:column;gap:10px;padding:15px;border:1px solid var(--line);border-radius:16px;background:var(--panel2)}.html-project h3{margin:0;font-size:16px}.html-project p{margin:0;color:var(--muted);font-size:13px;line-height:1.7;flex:1}.html-project-meta{font-size:12px;color:var(--muted)}.html-project-actions{display:flex;gap:8px;flex-wrap:wrap}.html-project-actions a{flex:1;text-align:center;text-decoration:none;padding:10px;border-radius:10px;font-size:12px;min-width:100px}.html-empty{padding:24px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted);grid-column:1/-1}
+
+/* SENDRO listing + storefront polish — visual-only layer */
+:root{
+  --red:#21c7a8;
+  --red2:#7ce8d5;
+  --md-sys-color-primary:#21c7a8;
+  --md-sys-color-on-primary:#062b25;
+  --md-sys-color-primary-container:#12483f;
+  --md-sys-color-on-primary-container:#b9fff1;
+  --md-sys-color-outline-variant:#29443f;
+}
+body{
+  background:
+    radial-gradient(ellipse at 12% 0%,rgba(33,199,168,.10),transparent 34%),
+    radial-gradient(ellipse at 92% 18%,rgba(87,113,255,.08),transparent 30%),
+    var(--bg);
+}
+.top{backdrop-filter:blur(16px)}
+.hero{
+  border-color:#23675d;
+  background:linear-gradient(120deg,#102b29 0%,#171c23 55%,#14151d 100%);
+}
+.hero:after{background:rgba(33,199,168,.16)}
+.hero h1 span{color:#7ce8d5}
+.hero-art{border:1px solid #ffffff20;background:linear-gradient(145deg,#164d44,#102b29)}
+.searchrow:focus-within{border-color:#21c7a8;box-shadow:0 0 0 3px #21c7a81c}
+.chip.active{background:#12483f;border-color:#21c7a8;color:#b9fff1}
+.app{position:relative;isolation:isolate}
+.app:before{
+  content:"";position:absolute;inset:0 0 auto;height:3px;
+  background:linear-gradient(90deg,#21c7a8,#6d9cff);opacity:0;transition:opacity .2s;
+}
+.app:hover:before{opacity:1}
+.app:hover{border-color:#21c7a866;box-shadow:0 16px 38px #0005}
+.app-cover,.detail-cover{background:#111b1a}
+.free-tag{color:#9af0dc;border-color:#286b5d;background:#123b332e}
+.status-pill{border:1px solid var(--line)}
+@media(max-width:600px){
+  .wrap{padding-inline:14px}
+  .hero{box-shadow:0 12px 34px #0003}
+}
+@media(prefers-reduced-motion:reduce){
+  .app,.app:before{transition:none}
+}
+
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 </head>
