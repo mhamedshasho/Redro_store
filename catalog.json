@@ -1,5 +1,18 @@
 [
   {
+    "id": "sendro",
+    "name": "SENDRO",
+    "category": "tools",
+    "version": "0.1.147",
+    "status": "available",
+    "description": "مشاركة الملفات بين أجهزة أندرويد القريبة عبر Wi‑Fi وQR، مع سجل النقل وموافقة الاستقبال والتحقق من سلامة الملفات. أحدث APK منشور حالياً هو معاينة Android؛ لا إعلانات ولا حسابات.",
+    "url": "https://github.com/mhamedshasho/sendro-share",
+    "image": "https://raw.githubusercontent.com/mhamedshasho/sendro-share/main/sendro/brand/sendro-logo.svg",
+    "apkUrl": "https://github.com/mhamedshasho/sendro-share/releases/download/v0.1.147/app-release.apk",
+    "cover": "https://raw.githubusercontent.com/mhamedshasho/sendro-share/main/sendro/brand/sendro-logo.svg",
+    "repo": "https://github.com/mhamedshasho/sendro-share"
+  },
+  {
     "id": "redro-todo",
     "name": "Redro To-Do",
     "category": "productivity",
